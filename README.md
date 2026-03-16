@@ -1,6 +1,6 @@
 # debversor
 
-`debversor` is a small Rust CLI utility to parse versions from packages for debian. Specially usefull to set pin versions in Dockerfiless :whale:
+`debversor` is a small Rust CLI utility to parse versions from packages for debian. Specially usefull to set pin versions in Dockerfiles :whale:
 
 It parses the `Packages.gz` index for a Debian distribution and architecture.
 
