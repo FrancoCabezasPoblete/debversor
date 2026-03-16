@@ -1,0 +1,11 @@
+[package]
+name = "debversor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-compression ={ version =  "0.4.41", features = ["tokio", "gzip"] }
+futures = "0.3.32"
+reqwest = { version =  "0.13.2", default-features = false, features = ["stream", "rustls"] }
+tokio = { version = "1.50.0", features = ["full"] }
+tokio-util = "0.7.18"
